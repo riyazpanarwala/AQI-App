@@ -643,6 +643,7 @@ export default StyleSheet.create({
 
     // City header with favorite
     cityHeader: {
+        flexWrap: 'wrap',
         flexDirection: 'row',
         alignItems: 'center',
         justifyContent: 'center',
